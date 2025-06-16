@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="bg-primary-subtle"">
+<div class="w-75 mx-auto py-5 register-form mt-4">
+      <h1 class="text-center">Smart Login System</h1>
+      <form id="loginForm" class="w-75 mx-auto py-5">
+      
+        <div>
+          <input
+            id="emailInput"
+            class="form-control mb-3"
+            type="email"
+            placeholder="Enter your email"
+          />
+        </div>
+        <div>
+          <input
+            id="passwordInput"
+            class="form-control mb-3"
+            type="password"
+            placeholder="Enter your password"
+          />
+
+        </div>
+    <div id="wrongMessage" class="alert alert-danger py-1 mt-1 d-none text-center wrongMessage">Email or password is incorrect</div>
+        <button
+         type="submit"
+          id="loginBtn"
+          class="btn btn-primary w-100 "
+        >
+        Login
+        </button>
+        <p class="text-center mt-2">
+          You have an account? <a href="index.html">Sign up</a>
+        </p>
+      </form>
+    </div>
+
+
+
+
+<script src="JS/bootstrap.bundle.min.js"></script>
+<script src="JS/main.js"></script>
+</body>
+</html>
